@@ -27,3 +27,8 @@ dist-ssr
 
 *storybook.log
 storybook-static
+
+# Local environment configuration
+.env
+.env.*
+!.env.example
