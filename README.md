@@ -21,22 +21,6 @@
 
 ByteBank is a digital-banking application created for the FIAP postgraduate program in Front-end Engineering. It demonstrates modern React architecture, protected navigation, client and server-state patterns, responsive UI, form validation, charts, and a local mock API.
 
-### Architecture
-
-```mermaid
-flowchart LR
-    User --> UI[React application]
-    UI --> Auth[DummyJSON authentication API]
-    UI --> Mock[Local json-server mock API]
-```
-
-### Trade-offs & next steps
-
-- This is an academic simulation, not a production banking system. Authentication and banking data rely on demo services.
-- The mock API makes local development straightforward, but it does not demonstrate production persistence or authorization.
-- A production-oriented extension would require a secure backend, server-side authorization, persistent storage, and automated integration tests.
-- The repository name references AWS deployment; deployment infrastructure and an active deployment should be verified separately before making claims about them.
-
 ## ✨ Features
 
 - 💰 Checking and savings account views
